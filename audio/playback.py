@@ -1,4 +1,3 @@
-import sounddevice as sd
 import numpy as np
 
 class ToneGenerator:
@@ -10,6 +9,10 @@ class ToneGenerator:
 
     def start(self, waveform, pan=0.5):
         self.waveform = waveform
+        # Imported here so the CLI and tests work on machines with no audio
+        # server: sounddevice opens PortAudio as soon as it is imported.
+        import sounddevice as sd
+
         self.stream = sd.OutputStream(callback=self.audio_callback, samplerate=self.sample_rate, channels=2)
         self.is_playing = True
         
