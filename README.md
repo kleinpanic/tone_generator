@@ -1,5 +1,7 @@
 # Tone Generator
 
+[![CI](https://github.com/kleinpanic/tone_generator/actions/workflows/ci.yml/badge.svg)](https://github.com/kleinpanic/tone_generator/actions/workflows/ci.yml)
+
 Generate sine, square, triangle and sawtooth tones from a Tk GUI or the command line.
 
 ## Requirements
@@ -80,3 +82,7 @@ venv/bin/pip-audit -r build/requirements.txt
 ```
 
 CI runs the same steps on Python 3.11–3.13 (`.github/workflows/ci.yml`).
+
+## License
+
+GPL-3.0. See [LICENSE](LICENSE).
